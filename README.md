@@ -14,7 +14,7 @@
 <a href="mailto:vbortesgueva@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-7F00FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Toulouse%2C%20France-FR%20%7C%20EN%20%7C%20ES-00FF87?style=for-the-badge&labelColor=0D1117" alt="Location and Languages" />
+<img src="https://img.shields.io/static/v1?label=Toulouse%2C+France&message=FR+%E2%80%A2+EN+%E2%80%A2+ES&color=00B8D9&labelColor=0D1117&style=for-the-badge" alt="Toulouse, France — FR, EN, ES" />
 
 </div>
 
@@ -126,7 +126,7 @@ I build **local-first, guardrailed AI systems** backed by real software engineer
 <img src="https://img.shields.io/badge/XGBoost_%26_SHAP-00B8D9?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
 <img src="https://img.shields.io/badge/Pydantic_v2-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
-<img src="https://img.shields.io/badge/pytest_%7C_ruff_%7C_mypy-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/static/v1?label=&message=pytest+%E2%80%A2+ruff+%E2%80%A2+mypy&color=0A9EDC&style=for-the-badge&logo=pytest&logoColor=white" />
 
 <br/>
 
