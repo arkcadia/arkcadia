@@ -126,7 +126,7 @@ I build **local-first, guardrailed AI systems** backed by real software engineer
 <img src="https://img.shields.io/badge/XGBoost_%26_SHAP-00B8D9?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
 <img src="https://img.shields.io/badge/Pydantic_v2-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
-<img src="https://img.shields.io/static/v1?label=&message=pytest+%E2%80%A2+ruff+%E2%80%A2+mypy&color=0A9EDC&style=for-the-badge&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/badge/pytest_%26_mypy-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 
 <br/>
 
