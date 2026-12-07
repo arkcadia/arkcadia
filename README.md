@@ -1,16 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00D4FF,100:00FF87&height=230&section=header&text=ARKCADIA%20&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Low-Level%20Software%20%E2%80%A2%20Systems%20%E2%80%A2%20AI%20Inference&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00D4FF,100:00FF87&height=210&section=header&text=Valentin%20Bort-Esgueva&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20Engineering%20%E2%80%A2%20Local-First%20Agents%20%E2%80%A2%20RAG%20%26%20Evals%20%E2%80%A2%20Systems&descAlignY=58&descSize=17" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=900&lines=Building+software+close+to+the+metal;C+%7C+C%2B%2B+%7C+Python+%7C+Linux;Networking+%E2%80%A2+Systems+%E2%80%A2+AI+Inference;Turning+coffee+into+segfaults+since+2023" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=900&lines=Building+guardrailed%2C+local-first+AI+systems;LangGraph+%E2%80%A2+FastMCP+%E2%80%A2+RAG+%E2%80%A2+LLM+Evals;Python+%26+C%2B%2B+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL%2Fpgvector;Shipping+AI+pipelines+with+real+tests+%26+benchmarks" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=arkcadia&label=PROFILE+VIEWS&color=7F00FF&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/arkcadia?label=FOLLOWERS&style=for-the-badge&color=00B8D9&labelColor=0D1117" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/BASED%20IN-TOULOUSE%2C%20FRANCE-00FF87?style=for-the-badge&labelColor=0D1117" alt="Based in Toulouse, France" />
+<a href="https://www.linkedin.com/in/valentin-bort-esgueva">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:vbortesgueva@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-7F00FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<img src="https://img.shields.io/badge/Toulouse%2C%20France-FR%20%7C%20EN%20%7C%20ES-00FF87?style=for-the-badge&labelColor=0D1117" alt="Location and Languages" />
 
 </div>
 
@@ -19,90 +23,50 @@
 ## `> whoami`
 
 ```text
-┌──(arkcadia@github)-[~]
+┌──(valentin@arkcadia)-[~]
 └─$ cat profile.txt
 
 Name      : Valentin Bort-Esgueva
-Role      : Computer Science student @ Epitech Toulouse
-Focus     : Low-level software • Systems programming • Networking
-Exploring : Local LLM inference • AI systems • Performance
-Stack     : C • C++ • Python • Linux
+Role      : AI Engineering / MSc CS Student @ Epitech Toulouse
+Focus     : Local-first LLM Agents • MCP Servers • RAG & Evaluation Systems
+Edge      : Systems Programming (C++ / Linux) applied to reliable AI pipelines
+Languages : French • English • Spanish
 ```
 
-I like understanding what happens **under the abstraction layer**: memory, processes, networking, parsers, runtimes, performance and the pieces that make software actually run.
-
-- 🔧 Mostly interested in **C/C++ software engineering**, systems and low-level development
-- 🐧 Comfortable working in **Linux / Unix environments**
-- 🌐 Interested in **network programming**, protocols and distributed software
-- 🧠 Currently exploring **AI / LLM inference engines**
-- 🛰️ Strong interest in **aerospace, complex systems and industrial software**
-- 🎓 Third-year student at **Epitech Toulouse**
-- 💼 Completed a **4-month software development internship at SPHEREA**
+I build **local-first, guardrailed AI systems** backed by real software engineering: strict schemas, read-only SQL & SSRF protections, deterministic + LLM-as-a-Judge regression suites, and clean data pipelines. My background in **C++ and Linux systems programming** shapes how I build AI software—from data ingestion and evaluation all the way down to local model inference.
 
 ---
 
-## ⚙️ Tech Arsenal
-
-<div align="center">
-
-### Core
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,bash,linux&theme=dark" alt="Core skills" />
-
-### Tools & Environment
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,cmake,docker,vscode,neovim,ubuntu&theme=dark" alt="Tools" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/C-Low--Level-7F00FF?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C%2B%2B-Systems-00B8D9?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-Daily%20Driver-00FF87?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/AI-Inference-7F00FF?style=for-the-badge&logo=openai&logoColor=white" />
-
-</div>
-
----
-
-## 🚀 What I'm Building
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 LogInsight
+### AI Supply Chain Copilot
+**Local-first agentic analytics & decision-support platform** running on Docker Compose + Ollama with zero external API keys.
 
-A project focused on **log parsing, normalization and analysis**.
+- **Agent & Tools:** LangGraph `StateGraph` behind a 7-endpoint FastAPI gateway connected to a 4-tool **FastMCP** server (`query_sql`, `search_docs`, `predict_delay`, `simulate`).
+- **RAG + Tabular ML:** PostgreSQL 16 + `pgvector` (HNSW cosine search over 384-dim embeddings) + **XGBoost + TreeSHAP** (top-5 risk drivers) tracked in MLflow (`ROC-AUC > 0.78`).
+- **Guardrails & CI:** Two-layer read-only SQL (`sqlglot` AST allowlist + Postgres `readonly_user` with 5s timeout), **42 pytest tests** (including adversarial SQL payloads), and an **18-case eval benchmark** in GitHub Actions.
 
-**What interests me here**
-- Data parsing
-- Configurable processing
-- Clean domain models
-- Developer tooling
-
-<a href="https://github.com/arkcadia/LogInsight">
-  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/arkcadia/AI-Supply-Chain-Copilot">
+  <img src="https://img.shields.io/badge/View%20Repo-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="AI Supply Chain Copilot Repo" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Local LLM Inference Engine
+### DocGuard AI
+**Local CLI regression-testing engine for RAG AI assistants** that separates real regressions from legitimate documentation changes.
 
-A long-term team project exploring what happens between a trained model and the hardware that runs it.
+- **Hybrid Evaluation:** Deterministic assertions (`p50`/`p95` latency, citations, keywords, regex) + **LLM-as-a-Judge** (`Ollama qwen2.5:7b` or offline fake judge).
+- **Regression vs. Evolution:** Baseline comparator flags `TRUE_REGRESSION` vs. `DOC_EVOLUTION` via `source_revision` tracking, paired with a Git/Markdown-diff test proposal generator.
+- **Hardened & Verified:** SSRF-hardened HTTP client, 6 fault-injection modes in the FastAPI demo server, `pytest`, `ruff`, and `mypy --strict`.
 
-**Topics**
-- Model loading
-- Token processing
-- Runtime architecture
-- Memory & performance
-- CPU / GPU execution
-
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7F00FF?style=for-the-badge" />
+<a href="https://github.com/arkcadia/dogward">
+  <img src="https://img.shields.io/badge/View%20Repo-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="DocGuard AI Repo" />
+</a>
 
 </td>
 </tr>
@@ -110,18 +74,26 @@ A long-term team project exploring what happens between a trained model and the 
 <tr>
 <td width="50%" valign="top">
 
-### 🛰️ SPHEREA — Internship
+### LogInsight
+**Local log investigation & observability tool** built with a C++20 CLI and Qt 6 desktop app, packaged as an Ubuntu `.deb` release.
 
-Worked on **C++ tooling for parsing, restructuring and validating heterogeneous exported data** in an industrial software environment.
+- **High-Volume Parsing:** Processes multi-service batches up to **128 files / 200,000 lines** with exact `trace_id` / `request_id` correlation, session baseline diffs, and up to 16 burst-alert rules.
+- **Scale & Live Tail:** Temporary SQLite index for paginated large-log browsing and 5,000-line live file tailing with Unix truncation/rotation handling.
 
-**Topics**
-- Dynamic parsers
-- Data migration
-- Automated validation
-- Python testing
-- Reliability & maintainability
+<a href="https://github.com/arkcadia/LogInsight">
+  <img src="https://img.shields.io/badge/View%20Repo-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="LogInsight Repo" />
+</a>
 
-<img src="https://img.shields.io/badge/EXPERIENCE-C%2B%2B%20SOFTWARE-00FF87?style=for-the-badge&logo=cplusplus&logoColor=black" />
+</td>
+<td width="50%" valign="top">
+
+### Local LLM Inference Engine
+**Long-term systems & AI team project** exploring what happens between trained model weights and the hardware running them.
+
+- **Focus Areas:** Model loading, tokenization & token processing, runtime architecture, memory layout, and CPU/GPU execution performance.
+- **Why:** Pairing applied AI orchestration (Python/LangGraph/MCP) with low-level runtime understanding (C++/Linux).
+
+<img src="https://img.shields.io/badge/Status-In%20Development-7F00FF?style=for-the-badge" alt="In Development" />
 
 </td>
 </tr>
@@ -129,79 +101,94 @@ Worked on **C++ tooling for parsing, restructuring and validating heterogeneous 
 
 ---
 
-## 📊 GitHub Telemetry
+## Experience & Background
+
+- **Software & Data Pipeline Intern @ SPHEREA** *(Sep 2025 – Dec 2025 · Toulouse)*  
+  Built a C++ multi-format conversion pipeline from scratch for a storage-system redesign (handling exports up to ~1,000 files into validated JSON with cross-file dependency resolution) and automated Python regression tests to verify conversion accuracy.
+- **MSc Computer Science @ Epitech Toulouse** *(2024 – 2029 · 3rd Year)*  
+  Project-driven systems and AI engineering curriculum, frequent hackathon builder.
+- **Certification:** AWS Academy Graduate — Microservices and CI/CD Pipeline Builder.
+
+---
+
+## Tech Stack
 
 <div align="center">
-  
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arkcadia&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=7F00FF&icon_color=00E5FF&text_color=C9D1D9&ring_color=00FF87" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arkcadia&layout=compact&hide_border=true&bg_color=0D1117&title_color=7F00FF&text_color=C9D1D9" alt="Top languages" />
 
-<br/><br/>
+**AI, Agents & ML**
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=arkcadia&hide_border=true&background=0D1117&stroke=7F00FF&ring=00E5FF&fire=00FF87&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/FastMCP-7F00FF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG_%26_pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/XGBoost_%26_SHAP-00B8D9?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Pydantic_v2-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
+<img src="https://img.shields.io/badge/pytest_%7C_ruff_%7C_mypy-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+
+<br/>
+
+**Core Languages, Backend & Systems**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,fastapi,postgres,sqlite,docker,aws,linux&theme=dark" alt="Core languages and backend" />
+
+<br/>
+
+**Tooling & Environment**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,cmake,qt,bash,vscode,neovim&theme=dark" alt="Tooling and environment" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## Current Focus
+
+```python
+from dataclasses import dataclass, field
+
+
+@dataclass(frozen=True)
+class CurrentFocus:
+    building: list[str] = field(default_factory=lambda: [
+        "Local-first LLM agents & FastMCP tool servers",
+        "Deterministic + LLM-as-a-Judge RAG evaluation pipelines",
+        "Guardrailed Text-to-SQL & production AI backends (FastAPI + pgvector)",
+        "Local LLM inference engine internals (C++ / Linux)",
+    ])
+    open_to: str = "AI Engineering / Applied AI internships"
+```
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arkcadia&theme=tokyonight" width="100%" alt="GitHub contribution activity" />
 
-</div>
+<br/><br/>
 
----
-
-## ⚡ Developer Snapshot
-
-<div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arkcadia&theme=tokyonight" alt="GitHub profile stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arkcadia&theme=tokyonight&utcOffset=2" alt="GitHub productive time" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arkcadia&theme=tokyonight" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arkcadia&theme=tokyonight" alt="Repos per language" />
 
 </div>
 
 ---
 
-## 🎯 Current Focus
-
-```cpp
-struct CurrentFocus {
-    std::vector<std::string> learning = {
-        "Modern C++",
-        "Systems programming",
-        "Local LLM inference",
-        "Performance optimization"
-    };
-
-    std::vector<std::string> interests = {
-        "Low-level software",
-        "Networking",
-        "AI runtimes",
-        "Aerospace systems"
-    };
-};
-```
-
----
-
-## 🤝 Let's Connect
-
 <div align="center">
 
-<a href="https://github.com/arkcadia">
-  <img src="https://img.shields.io/badge/GitHub-ARKCADIA-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+### Let's Build Reliable AI Systems
+
+<a href="https://www.linkedin.com/in/valentin-bort-esgueva">
+  <img src="https://img.shields.io/badge/LinkedIn-Valentin%20Bort--Esgueva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://fr.linkedin.com/in/valentin-bort-esgueva">
-  <img src="https://img.shields.io/badge/LinkedIn-VALENTIN%20BORT--ESGUEVA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="mailto:vbortesgueva@gmail.com">
+  <img src="https://img.shields.io/badge/Email-vbortesgueva%40gmail.com-7F00FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br/><br/>
 
-### 💻 *"Build it. Break it. Understand why it broke. Build it better."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF87,50:00D4FF,100:7F00FF&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF87,50:00D4FF,100:7F00FF&height=110&section=footer" width="100%" />
 
 </div>
