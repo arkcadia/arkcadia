@@ -33,7 +33,7 @@ Edge      : Systems Programming (C++ / Linux) applied to reliable AI pipelines
 Languages : French • English • Spanish
 ```
 
-I build **local-first, guardrailed AI systems** backed by real software engineering: strict schemas, read-only SQL & SSRF protections, deterministic + LLM-as-a-Judge regression suites, and clean data pipelines. My background in **C++ and Linux systems programming** shapes how I build AI software—from data ingestion and evaluation all the way down to local model inference.
+I build **local-first, guardrailed AI systems** backed by real software engineering: strict schemas, read-only SQL & SSRF protections, deterministic + LLM-as-a-Judge regression suites, and clean data pipelines. My background in **C++ and Linux systems programming** shapes how I engineer reliable AI software from data ingestion through evaluation.
 
 ---
 
@@ -87,13 +87,15 @@ I build **local-first, guardrailed AI systems** backed by real software engineer
 </td>
 <td width="50%" valign="top">
 
-### Local LLM Inference Engine
-**Long-term systems & AI team project** exploring what happens between trained model weights and the hardware running them.
+### Zappy
+**Networked multi-agent simulation** in C++23 where autonomous agents survive, coordinate, and evolve in a shared world.
 
-- **Focus Areas:** Model loading, tokenization & token processing, runtime architecture, memory layout, and CPU/GPU execution performance.
-- **Why:** Pairing applied AI orchestration (Python/LangGraph/MCP) with low-level runtime understanding (C++/Linux).
+- **Multi-Agent Coordination:** Autonomous C++23 clients using role-based state machines (Pioneer, Leader, Worker, Ritualist), leader election, directional broadcasts, and shared rally points.
+- **Systems & Visualization:** Non-blocking TCP/`poll` simulation server paired with real-time 2D and 3D `raylib` viewers and a graphical JSON-configured launcher.
 
-<img src="https://img.shields.io/badge/Status-In%20Development-7F00FF?style=for-the-badge" alt="In Development" />
+<a href="https://github.com/arkcadia/Zappy">
+  <img src="https://img.shields.io/badge/View%20Repo-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Zappy Repo" />
+</a>
 
 </td>
 </tr>
@@ -154,7 +156,7 @@ class CurrentFocus:
         "Local-first LLM agents & FastMCP tool servers",
         "Deterministic + LLM-as-a-Judge RAG evaluation pipelines",
         "Guardrailed Text-to-SQL & production AI backends (FastAPI + pgvector)",
-        "Local LLM inference engine internals (C++ / Linux)",
+        "Private, local-first AI workflows powered by Ollama & Docker",
     ])
     open_to: str = "AI Engineering / Applied AI internships"
 ```
