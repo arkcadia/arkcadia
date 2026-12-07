@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00D4FF,100:00FF87&height=210&section=header&text=Valentin%20Bort-Esgueva&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20Engineering%20%E2%80%A2%20Local-First%20Agents%20%E2%80%A2%20RAG%20%26%20Evals%20%E2%80%A2%20Systems&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00D4FF,100:00FF87&height=210&section=header&text=Valentin%20Bort-Esgueva&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20Engineering%20%E2%80%A2%20Local-First%20Agents%20%E2%80%A2%20RAG%20%E2%80%A2%20Evals%20%E2%80%A2%20Systems&descAlignY=58&descSize=17" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=900&lines=Building+guardrailed%2C+local-first+AI+systems;LangGraph+%E2%80%A2+FastMCP+%E2%80%A2+RAG+%E2%80%A2+LLM+Evals;Python+%26+C%2B%2B+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL%2Fpgvector;Shipping+AI+pipelines+with+real+tests+%26+benchmarks" alt="Typing SVG" />
